@@ -79,3 +79,7 @@ cv:
         level: Expert
         icon: fa-solid fa-code
         keywords: "Python, R, Rust"
+      - name: Machine Learning
+        level: Expert
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, Pyro"

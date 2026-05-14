@@ -11,7 +11,9 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+    {%- capture base_href -%}href="{{ site.baseurl }}/{%- endcapture -%}
+    {%- assign subtitle_html = page.subtitle | replace: 'href="/', base_href -%}
+    <p class="desc">{{ subtitle_html }}</p>
   </header>
 
   <article>

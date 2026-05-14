@@ -2,12 +2,14 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research themes and software developed by the Qin AIM Lab.
 nav: true
-nav_order: 3
-display_categories: [work, fun]
+nav_order: 4
+display_categories: [research, software]
 horizontal: false
 ---
+
+The **Qin AIM Lab** builds computational methods at the interface of AI and multi-omics, with a focus on spatial transcriptomics, long-read sequencing, cancer and clinical genomics, and regulatory genomics. Below are the lab's main **research directions** and the **open-source software** we develop and maintain. Each card links to a short overview and the related publications.
 
 <!-- pages/projects.md -->
 <div class="projects">

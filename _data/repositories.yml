@@ -1,14 +1,13 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - qinqian
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - qinqian/qqinlab # this website (al-folio source)
+  - qinqian/minisv.py # Long-Read Somatic SV (pangenome + de novo personal assembly)
+  - TrinityCTAT/CTAT-LR-fusion # long-read fusion transcript caller
+  - pinellolab/pyrovelocity # probabilistic RNA velocity inference
+  - liulab-dfci/lisa2 # transcriptional regulator inference from chromatin
+  - cfce/chilin # ChIP-seq / DNase-seq QC and analysis pipeline
+  # - <owner>/<repo> # Cistrome Data Browser (TODO: confirm GitHub repo or omit)

@@ -2,10 +2,12 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
-nav: true
-nav_order: 4
+description: Live GitHub stats for the PI's profile and the lab's open-source software.
+nav: false
+nav_order: 7
 ---
+
+Live GitHub activity for the **Qin AIM Lab**. The first card shows the PI's overall profile. The cards below are the repositories behind the tools featured on the [projects]({{ '/projects/' | relative_url }}) page. For narrative descriptions and related publications, see the projects page; for raw activity (stars, commits, PRs, languages), browse here.
 
 {% if site.data.repositories.github_users %}
 

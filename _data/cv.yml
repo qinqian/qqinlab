@@ -25,7 +25,7 @@ cv:
 
     Experience:
       - company: Brigham and Women's Hospital, Harvard Medical School
-        position: Computational Biologist
+        position: Research Scientist
         location: Boston, MA, USA
         start_date: 2025-05
         end_date: 2026-04
@@ -34,7 +34,7 @@ cv:
           - Developed Xenium cell segmentation pipelines for robust spatial transcriptomics data processing.
           - Built computational workflows to analyze tissue organization, cell states, and cell-cell interactions in autoimmune disease cohorts.
       - company: Dana-Farber Cancer Institute, Harvard Medical School
-        position: Computational Biologist
+        position: Staff Scientist / Collaborator
         location: Boston, MA, USA
         start_date: 2024-07
         end_date: 2026-04

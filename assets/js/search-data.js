@@ -143,13 +143,6 @@ ninja.data = [{
           section: "Teachings",handler: () => {
               window.location.href = "/qqinlab/teachings/course-template/";
             },},{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%71%69%61%6E%71%69%6E%64@%67%6D%61%69%6C.%63%6F%6D", "_blank");
-        },
-      },{
         id: 'social-github',
         title: 'GitHub',
         section: 'Socials',

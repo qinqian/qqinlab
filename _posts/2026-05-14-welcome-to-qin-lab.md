@@ -7,7 +7,7 @@ description: Introducing the Qin AIM Lab's research directions in AI, spatial mu
 related_posts: false
 ---
 
-Welcome to the **Qin AIM Lab**, the **AI** and **M**ulti-Omics Research for Precision Medicine **Lab** at the School of Artificial Intelligence, Wuhan University. We are building AI-driven computational biology methods and reproducible multi-omics workflows for understanding gene regulation, cancer genomics, immune-mediated disease, and precision medicine.
+Welcome to the **Qin AIM Lab**, the **AI** and **M**ulti-Omics Research for Precision Medicine **Lab** at the School of AI, Wuhan University. We are building AI-driven computational biology methods and reproducible multi-omics workflows for understanding gene regulation, cancer genomics, immune-mediated disease, and precision medicine.
 
 A central direction of the lab is **Xenium spatial transcriptomics methodology development**. We are especially interested in scalable cell segmentation, tissue architecture analysis, cell-state mapping, and cell-cell interaction modeling for large tissue cohorts, including autoimmune diseases such as rheumatoid arthritis and inflammatory bowel disease.
 

@@ -13,6 +13,6 @@ profiles:
     image_circular: true
     more_info: >
       <p>Principal Investigator</p>
-      <p>Professor, School of Artificial Intelligence</p>
-      <p>Wuhan University</p>
+      <p>Professor, School of AI</p>
+      <p><a href="https://en.whu.edu.cn/" target="_blank" rel="noopener noreferrer">Wuhan University</a></p>
 ---

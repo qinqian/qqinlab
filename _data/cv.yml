@@ -1,7 +1,7 @@
 cv:
   name: Qian Qin
-  label: Professor, School of Artificial Intelligence, Wuhan University
-  email: qianqind@gmail.com
+  label: Principal Investigator / Professor, School of AI, Wuhan University
+  email: qinqian@whu.edu.cn
   location: Wuhan, China
   image: /assets/img/qian-qin.jpg
   summary: Computational biologist developing AI and multi-omics methods with a professional focus on large-scale Xenium spatial transcriptomics analysis and long-read RNA-seq/DNA-seq structural variant analysis. Current work includes autoimmune diseases such as rheumatoid arthritis and inflammatory bowel disease, scalable Xenium cell segmentation pipelines, and long-read sequencing approaches for resolving complex transcriptomic and genomic variation.

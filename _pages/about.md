@@ -9,10 +9,9 @@ profile:
   image: qian-qin.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Professor</p>
-    <p>School of Artificial Intelligence</p>
-    <p>Wuhan University</p>
-    <p><a href="mailto:qianqind@gmail.com">qianqind@gmail.com</a></p>
+    <p>Principal Investigator</p>
+    <p>Professor, School of AI</p>
+    <p><a href="https://en.whu.edu.cn/" target="_blank" rel="noopener noreferrer">Wuhan University</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -28,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Welcome to the **Qin AIM Lab**, the **AI** and **M**ulti-Omics Research for Precision Medicine **Lab** at the School of Artificial Intelligence, Wuhan University. We develop AI-driven computational biology methods and multi-omics platforms to understand gene regulation, cancer evolution, immune-mediated disease mechanisms, and clinically relevant genomic variation.
+Welcome to the **Qin AIM Lab**, the **AI** and **M**ulti-Omics Research for Precision Medicine **Lab** at the School of AI, Wuhan University. We develop AI-driven computational biology methods and multi-omics platforms to understand gene regulation, cancer evolution, immune-mediated disease mechanisms, and clinically relevant genomic variation.
 
 The lab combines expertise in epigenomics, clinical genomics, cancer genomics, single-cell analysis, spatial transcriptomics, and biomedical software translation. A major focus is **Xenium spatial transcriptomics methodology development**, including scalable cell segmentation, tissue architecture analysis, cell-state mapping, and cell-cell interaction workflows for large autoimmune disease cohorts such as rheumatoid arthritis and inflammatory bowel disease.
 

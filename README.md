@@ -30,14 +30,13 @@ where they come from:
 | Blog / Books            | `/blog/`, `/books/` | `_posts/`, `_books/`                        |
 
 Notable lab and related software surfaced on the Repositories page includes
-`minisv.py` (long-read somatic SV calling), `CTAT-LR-fusion`, `pyrovelocity`,
-`lisa2`, and `chilin` (see `_data/repositories.yml`).
+`minisv.py` (long-read somatic SV calling), `CTAT-LR-fusion`, `lisa2`, and
+`chilin` (see `_data/repositories.yml`).
 
 Site-wide configuration lives in `_config.yml`; social links in
-`_data/socials.yml`. To minimize scraping, no email is shown on the home page or
-in the footer — the only contact address is on the CV page (`_data/cv.yml`),
-rendered with the `[at]`/`[dot]` convention so no plaintext address appears in
-the page or its source.
+`_data/socials.yml`. To minimize scraping, contact email is rendered with the
+`[at]`/`[dot]` convention so no plaintext address appears in the page or its
+source.
 
 ## Local development
 

@@ -3,8 +3,8 @@ cv:
   label: Principal Investigator / Professor, School of AI, Wuhan University
   email: qinqian@whu.edu.cn
   location: Wuhan, China
-  image: /assets/img/qian-qin.jpg
-  summary: Computational biologist developing AI and multi-omics methods with a professional focus on large-scale Xenium spatial transcriptomics analysis and long-read RNA-seq/DNA-seq structural variant analysis. Current work includes autoimmune diseases such as rheumatoid arthritis and inflammatory bowel disease, scalable Xenium cell segmentation pipelines, and long-read sequencing approaches for resolving complex transcriptomic and genomic variation.
+  image: /assets/img/profile/qian-qin.jpg
+  summary: Computational biologist developing AI and multi-omics methods with a professional focus on spatial transcriptomics analysis and long-read RNA-seq/DNA-seq structural variant analysis. Current work includes cancer genomics, scalable cell segmentation pipelines, immune-mediated disease research, and long-read sequencing approaches for resolving complex transcriptomic and genomic variation.
 
   social_networks:
     - network: GitHub
@@ -20,27 +20,18 @@ cv:
         start_date: 2012-09
         end_date: 2017-06
         highlights:
-          - Advised by Prof. Xiaole Liu.
+          - Advised by Dr. Xiaole Shirley Liu
           - Contributed to the ENCODE project and developed computational methods, databases, and infrastructure for large-scale epigenomic data analysis.
 
     Experience:
-      - company: Brigham and Women's Hospital, Harvard Medical School
-        position: Research Scientist
-        location: Boston, MA, USA
-        start_date: 2025-05
-        end_date: 2026-04
-        summary: Focused on large-scale Xenium spatial transcriptomics analysis for autoimmune diseases, including rheumatoid arthritis and inflammatory bowel disease.
-        highlights:
-          - Developed Xenium cell segmentation pipelines for robust spatial transcriptomics data processing.
-          - Built computational workflows to analyze tissue organization, cell states, and cell-cell interactions in autoimmune disease cohorts.
-      - company: Dana-Farber Cancer Institute, Harvard Medical School
-        position: Staff Scientist / Collaborator
+      - company: Brigham and Women's Hospital; Dana-Farber Cancer Institute, Harvard Medical School
+        position: Research Scientist; Staff Scientist / Collaborator
         location: Boston, MA, USA
         start_date: 2024-07
         end_date: 2026-04
-        summary: Conducted computational biology research at a Harvard Medical School-affiliated cancer research institute, with emphasis on cancer genomics and long-read sequencing analysis.
+        summary: Conducted computational biology research across Harvard Medical School-affiliated research institutes, with emphasis on cancer genomics, long-read sequencing, multi-omics analysis, autoimmune disease research, and spatial transcriptomics methods.
         highlights:
-          - Worked on cancer genomics, multi-omics analysis, and long-read RNA-seq/DNA-seq structural variant interpretation.
+          - Developed computational workflows for long-read RNA-seq/DNA-seq analysis, structural variant interpretation, spatial transcriptomics data processing, tissue organization analysis, cell-state mapping, and cell-cell interaction analysis.
       - company: Broad Institute of MIT and Harvard
         position: Genomics Team Lead
         location: Cambridge, MA, USA
@@ -50,7 +41,7 @@ cv:
         highlights:
           - Developed and supported scalable pipelines for WGS, ATAC-seq, single-cell ATAC-seq, RNA-seq, and long-read RNA-seq/DNA-seq analysis.
           - Built workflows for structural variant analysis and integration across large-scale DepMap multi-omics datasets.
-      - company: Harvard Medical School and Massachusetts General Hospital
+      - company: Massachusetts General Hospital, Harvard Medical School
         position: Postdoctoral Research Fellow
         location: Boston, MA, USA
         start_date: 2019-08
@@ -61,8 +52,8 @@ cv:
           - Analyzed rhabdomyosarcoma single-cell lineage tracing data and CRISPR clonality recorder datasets, including GESTALT-based lineage recording systems.
           - Performed ChIP-seq data analysis for rhabdomyosarcoma regulatory genomics studies.
           - Developed single-cell dynamics models using Pyro and PyTorch.
-      - company: Children's Hospital of Fudan University
-        position: Assistant Researcher, Pediatric Research Institute
+      - company: Children's Hospital of Fudan University, Pediatric Research Institute
+        position: Assistant Research Scientist
         location: Shanghai, China
         start_date: 2017-07
         end_date: 2019-08

@@ -8,7 +8,7 @@ nav_order: 2
 
 profiles:
   - align: right
-    image: qian-qin.jpg
+    image: profile/qian-qin.jpg
     content: about_pi.md
     image_circular: true
     more_info: >

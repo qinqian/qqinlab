@@ -7,7 +7,6 @@ github_repos:
   - qinqian/qqinlab # this website (al-folio source)
   - qinqian/minisv.py # Long-Read Somatic SV (pangenome + de novo personal assembly)
   - TrinityCTAT/CTAT-LR-fusion # long-read fusion transcript caller
-  - pinellolab/pyrovelocity # probabilistic RNA velocity inference
   - liulab-dfci/lisa2 # transcriptional regulator inference from chromatin
   - cfce/chilin # ChIP-seq / DNase-seq QC and analysis pipeline
   # - <owner>/<repo> # Cistrome Data Browser (TODO: confirm GitHub repo or omit)

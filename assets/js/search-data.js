@@ -62,34 +62,12 @@ ninja.data = [{
             window.location.href = "/qqinlab/blog/2026/welcome-to-qin-lab/";
           
         },
-      },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
-        
-          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
-        section: "Posts",
-        handler: () => {
-          
-            window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
-          
-        },
-      },{id: "post-displaying-external-posts-on-your-al-folio-blog",
-        
-          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "",
-        section: "Posts",
-        handler: () => {
-          
-            window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
-          
-        },
       },{id: "news-the-qin-aim-lab-website-is-live",
           title: 'The Qin AIM Lab website is live.',
           description: "",
           section: "News",},{id: "projects-single-cell-and-spatial-multi-omics",
           title: 'Single cell and Spatial Multi-Omics',
-          description: "Probabilistic and AI-driven methods for single-cell and spatial transcriptomics, with a focus on Xenium and tissue architecture.",
+          description: "AI-driven methods for single-cell and spatial transcriptomics, with a focus on Xenium and tissue architecture.",
           section: "Projects",handler: () => {
               window.location.href = "/qqinlab/projects/research_1_single_cell_spatial/";
             },},{id: "projects-long-read-sequencing-methodology",
@@ -122,11 +100,6 @@ ninja.data = [{
           description: "Improving long-read somatic structural variant calling with pangenome and de novo personal genome assembly.",
           section: "Projects",handler: () => {
               window.location.href = "/qqinlab/projects/software_2_long_read_sv/";
-            },},{id: "projects-pyro-velocity",
-          title: 'Pyro-Velocity',
-          description: "Probabilistic RNA velocity inference from single-cell data with uncertainty quantification.",
-          section: "Projects",handler: () => {
-              window.location.href = "/qqinlab/projects/software_3_pyrovelocity/";
             },},{id: "projects-lisa",
           title: 'Lisa',
           description: "Inferring transcriptional regulators through integrative modeling of public chromatin accessibility and ChIP-seq data.",
@@ -137,11 +110,6 @@ ninja.data = [{
           description: "A data portal for ChIP-seq and chromatin accessibility data in human and mouse, with integrative gene regulation tools.",
           section: "Projects",handler: () => {
               window.location.href = "/qqinlab/projects/software_6_cistrome_db/";
-            },},{id: "teachings-course-title",
-          title: 'Course Title',
-          description: "A short description of the course.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/qqinlab/teachings/course-template/";
             },},{
         id: 'social-github',
         title: 'GitHub',

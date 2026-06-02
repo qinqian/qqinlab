@@ -4,7 +4,30 @@ layout: default
 {% assign year = page.date | date: '%Y' %}
 {% assign tags = page.tags | join: '' %}
 {% assign categories = page.categories | join: '' %}
-{% assign url_beginning = page.url | slice: 0, 6 %}
+{% assign current_lang = page.lang | default: site.default_lang | default: site.lang %}
+{% if current_lang == 'zh' %}
+  {% assign created_label = '发布于' %}
+  {% assign by_label = '作者：' %}
+  {% assign updated_label = '，最后更新于' %}
+  {% assign references_label = '参考文献' %}
+  {% assign post_date = page.date | date: '%Y-%m-%d' %}
+  {% assign blog_year_url = '/ch/blog/' %}
+  {% assign blog_tag_base_url = '/ch/blog/' %}
+  {% assign blog_category_base_url = '/ch/blog/' %}
+{% else %}
+  {% assign created_label = 'Created on' %}
+  {% assign by_label = 'by' %}
+  {% assign updated_label = ', last updated on' %}
+  {% assign references_label = 'References' %}
+  {% assign post_date = page.date | date: '%B %d, %Y' %}
+  {% assign blog_year_url = year | prepend: '/en/blog/' %}
+  {% assign blog_tag_base_url = '/en/blog/tag/' %}
+  {% assign blog_category_base_url = '/en/blog/category/' %}
+{% endif %}
+{% assign is_blog_page = false %}
+{% if page.url contains '/blog/' %}
+  {% assign is_blog_page = true %}
+{% endif %}
 
 {% if page._styles %}
   <!-- Page/Post style -->
@@ -17,23 +40,35 @@ layout: default
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
     <p class="post-meta">
-      Created on {{ page.date | date: '%B %d, %Y' }}
-      {% if page.author %}by {{ page.author }}{% endif %}
+      {{ created_label }}
+      {{ post_date }}
+      {% if page.author -%}
+        {{- by_label }}
+        {{ page.author -}}
+      {%- endif %}
       {% assign last_date = page.last_modified_at | default: page.last_updated %}
-      {% if last_date %}, last updated on {{ last_date | date: '%B %d, %Y' }}{% endif %}
+      {% if last_date -%}
+        {{- updated_label }}
+        {{ last_date | date: '%Y-%m-%d' -}}
+      {%- endif %}
       {% if page.meta %}• {{ page.meta }}{% endif %}
     </p>
     <p class="post-tags">
-      {% if url_beginning == '/blog/' %}
-        <a href="{{ year | prepend: '/blog/' | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
+      {% if is_blog_page %}
+        <a href="{{ blog_year_url | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
       {% else %}
         <i class="fa-solid fa-calendar fa-sm"></i> {{ year }}
       {% endif %}
       {% if tags != '' %}
         &nbsp; &middot; &nbsp;
         {% for tag in page.tags %}
-          {% if url_beginning == '/blog/' %}
-            <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
+          {% if is_blog_page %}
+            {% if current_lang == 'zh' %}
+              {% assign tag_url = blog_tag_base_url %}
+            {% else %}
+              {% assign tag_url = tag | slugify | prepend: blog_tag_base_url %}
+            {% endif %}
+            <a href="{{ tag_url | relative_url }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
           {% else %}
             <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}
           {% endif %}
@@ -46,8 +81,13 @@ layout: default
       {% if categories != '' %}
         &nbsp; &middot; &nbsp;
         {% for category in page.categories %}
-          {% if url_beginning == '/blog/' %}
-            <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ category -}}</a>
+          {% if is_blog_page %}
+            {% if current_lang == 'zh' %}
+              {% assign category_url = blog_category_base_url %}
+            {% else %}
+              {% assign category_url = category | slugify | prepend: blog_category_base_url %}
+            {% endif %}
+            <a href="{{ category_url | relative_url }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ category -}}</a>
           {% else %}
             <i class="fa-solid fa-tag fa-sm"></i> {{ category }}
           {% endif %}
@@ -76,7 +116,7 @@ layout: default
   {% endif %}
 
   {% if page.related_publications %}
-    <h2>References</h2>
+    <h2>{{ references_label }}</h2>
     <div class="publications">
       {% bibliography --group_by none --cited_in_order %}
     </div>

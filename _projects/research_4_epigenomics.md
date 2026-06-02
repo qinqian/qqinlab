@@ -1,7 +1,10 @@
 ---
 layout: page
 title: Epigenomics and Gene Regulation
+title_zh: 表观基因组学与基因调控
+url_zh: /ch/projects/research_4_epigenomics/
 description: Integrative modeling of transcription factor binding, chromatin accessibility, and cis-regulation across human and mouse.
+description_zh: 整合建模人类和小鼠中的转录因子结合、染色质可及性和顺式调控。
 img: assets/img/projects/epigenomics.jpg
 importance: 4
 category: research

@@ -2,8 +2,9 @@
 layout: page
 title: news
 permalink: /news/
-nav: true
-nav_order: 1
+redirect: /en/news/
+redirect_delay: 0
+sitemap: false
 ---
 
-{% include news.liquid %}
+Redirecting to [news]({{ '/en/news/' | relative_url }}).

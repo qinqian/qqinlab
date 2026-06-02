@@ -1,7 +1,10 @@
 ---
 layout: page
 title: minisv
+title_zh: minisv
+url_zh: /ch/projects/software_2_long_read_sv/
 description: Improving long-read somatic structural variant calling with pangenome and de novo personal genome assembly.
+description_zh: 结合泛基因组和从头个人基因组组装，提高长读长体细胞结构变异检测的灵敏度与精确度。
 img: assets/img/projects/long_read_sv.jpg
 importance: 2
 category: software

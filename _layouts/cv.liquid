@@ -14,6 +14,28 @@ layout: default
 {% endcomment %}
 
 <div class="post">
+  {% assign current_lang = page.lang | default: site.default_lang | default: site.lang %}
+  {% if current_lang == 'zh' %}
+    {% assign contact_information_label = '联系方式' %}
+    {% assign name_label = '姓名' %}
+    {% assign professional_title_label = '职务' %}
+    {% assign email_label = '邮箱' %}
+    {% assign phone_label = '电话' %}
+    {% assign location_label = '所在地' %}
+    {% assign website_label = '网站' %}
+    {% assign professional_summary_label = '个人简介' %}
+    {% assign experience_label = '工作经历' %}
+  {% else %}
+    {% assign contact_information_label = 'Contact Information' %}
+    {% assign name_label = 'Name' %}
+    {% assign professional_title_label = 'Professional Title' %}
+    {% assign email_label = 'Email' %}
+    {% assign phone_label = 'Phone' %}
+    {% assign location_label = 'Location' %}
+    {% assign website_label = 'Website' %}
+    {% assign professional_summary_label = 'Professional Summary' %}
+    {% assign experience_label = 'Experience' %}
+  {% endif %}
   <header class="post-header">
     <h1 class="post-title">
       {{ page.title }}
@@ -58,40 +80,54 @@ layout: default
 
       {% if render_rendercv and site.data.cv and site.data.cv.cv %}
         {% comment %} RenderCV format {% endcomment %}
-        {% assign cv = site.data.cv.cv %}
+        {% if current_lang == 'zh' and site.data.cv_zh and site.data.cv_zh.cv %}
+          {% assign cv = site.data.cv_zh.cv %}
+        {% else %}
+          {% assign cv = site.data.cv.cv %}
+        {% endif %}
 
         <!-- Header/Contact Information -->
         {% if cv.name or cv.label or cv.location or cv.email or cv.phone or cv.website %}
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">Contact Information</h3>
+            <h3 class="card-title font-weight-medium">{{ contact_information_label }}</h3>
             <table class="table table-cv table-sm table-borderless">
               {% if cv.name %}
                 <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Name</b></td>
+                  <td class="p-1 pr-2 font-weight-bold">
+                    <b>{{ name_label }}</b>
+                  </td>
                   <td class="p-1 pl-2 font-weight-light">{{ cv.name }}</td>
                 </tr>
               {% endif %}
               {% if cv.label %}
                 <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Professional Title</b></td>
+                  <td class="p-1 pr-2 font-weight-bold">
+                    <b>{{ professional_title_label }}</b>
+                  </td>
                   <td class="p-1 pl-2 font-weight-light">{{ cv.label }}</td>
                 </tr>
               {% endif %}
               {% if cv.email %}
                 <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Email</b></td>
+                  <td class="p-1 pr-2 font-weight-bold">
+                    <b>{{ email_label }}</b>
+                  </td>
                   <td class="p-1 pl-2 font-weight-light">{{ cv.email | replace: '@', ' [at] ' | replace: '.', ' [dot] ' }}</td>
                 </tr>
               {% endif %}
               {% if cv.phone %}
                 <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Phone</b></td>
+                  <td class="p-1 pr-2 font-weight-bold">
+                    <b>{{ phone_label }}</b>
+                  </td>
                   <td class="p-1 pl-2 font-weight-light">{{ cv.phone }}</td>
                 </tr>
               {% endif %}
               {% if cv.address %}
                 <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Location</b></td>
+                  <td class="p-1 pr-2 font-weight-bold">
+                    <b>{{ location_label }}</b>
+                  </td>
                   <td class="p-1 pl-2 font-weight-light">
                     {% if cv.address.street %}{{ cv.address.street }}, {% endif %}
                     {% if cv.address.city %}{{ cv.address.city }}, {% endif %}
@@ -102,7 +138,9 @@ layout: default
               {% endif %}
               {% if cv.website %}
                 <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Website</b></td>
+                  <td class="p-1 pr-2 font-weight-bold">
+                    <b>{{ website_label }}</b>
+                  </td>
                   <td class="p-1 pl-2 font-weight-light">
                     <a href="{{ cv.website }}" target="_blank">{{ cv.website }}</a>
                   </td>
@@ -115,7 +153,7 @@ layout: default
         <!-- Summary -->
         {% if cv.summary %}
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">Professional Summary</h3>
+            <h3 class="card-title font-weight-medium">{{ professional_summary_label }}</h3>
             <p>{{ cv.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
           </div>
         {% endif %}
@@ -129,7 +167,7 @@ layout: default
         {% if combined_experience.size > 0 %}
           <a class="anchor" id="experience"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">Experience</h3>
+            <h3 class="card-title font-weight-medium">{{ experience_label }}</h3>
             <div>
               {% assign entries = combined_experience %}
               {% include cv/experience.liquid %}
@@ -149,7 +187,39 @@ layout: default
 
           <a class="anchor" id="{{ section_title | slugify }}"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ section_title }}</h3>
+            {% if current_lang == 'zh' %}
+              {% case section_title %}
+                {% when 'Education' %}
+                  {% assign section_title_label = '教育经历' %}
+                {% when 'Awards' %}
+                  {% assign section_title_label = '奖励' %}
+                {% when 'Honors and Awards' %}
+                  {% assign section_title_label = '荣誉与奖励' %}
+                {% when 'Publications' %}
+                  {% assign section_title_label = '发表论文' %}
+                {% when 'Skills' %}
+                  {% assign section_title_label = '技能' %}
+                {% when 'Languages' %}
+                  {% assign section_title_label = '语言' %}
+                {% when 'Interests' %}
+                  {% assign section_title_label = '研究兴趣' %}
+                {% when 'Academic Interests' %}
+                  {% assign section_title_label = '学术兴趣' %}
+                {% when 'Certificates' %}
+                  {% assign section_title_label = '证书' %}
+                {% when 'Projects' %}
+                  {% assign section_title_label = '项目' %}
+                {% when 'Open Source Projects' %}
+                  {% assign section_title_label = '开源项目' %}
+                {% when 'References' %}
+                  {% assign section_title_label = '推荐人' %}
+                {% else %}
+                  {% assign section_title_label = section_title %}
+              {% endcase %}
+            {% else %}
+              {% assign section_title_label = section_title %}
+            {% endif %}
+            <h3 class="card-title font-weight-medium">{{ section_title_label }}</h3>
             <div>
               {% if section_title == 'Education' %}
                 {% assign entries = section_entries %}

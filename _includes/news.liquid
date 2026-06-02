@@ -15,13 +15,23 @@
           {% assign news_limit = news_size %}
         {% endif %}
         {% for item in news limit: news_limit %}
+          {% assign current_lang = page.lang | default: site.default_lang | default: site.lang %}
+          {% if current_lang == 'zh' %}
+            {% assign news_content = item.content_zh | default: item.content %}
+            {% assign news_title = item.title_zh | default: item.title %}
+            {% assign news_date = item.date | date: '%Y-%m-%d' %}
+          {% else %}
+            {% assign news_content = item.content %}
+            {% assign news_title = item.title %}
+            {% assign news_date = item.date | date: '%b %d, %Y' %}
+          {% endif %}
           <tr>
-            <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
+            <th scope="row" style="width: 20%">{{ news_date }}</th>
             <td>
               {% if item.inline %}
-                {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
+                {{ news_content | markdownify | remove: '<p>' | remove: '</p>' | emojify }}
               {% else %}
-                <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+                <a class="news-title" href="{{ item.url | relative_url }}">{{ news_title }}</a>
               {% endif %}
             </td>
           </tr>

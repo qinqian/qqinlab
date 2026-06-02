@@ -1,7 +1,10 @@
 ---
 layout: page
 title: CTAT-LR-Fusion
+title_zh: CTAT-LR-Fusion
+url_zh: /ch/projects/software_1_ctat_lr_fusion/
 description: Accurate fusion transcript identification from long- and short-read isoform sequencing at bulk or single-cell resolution.
+description_zh: 在 bulk 或单细胞分辨率下，基于长读长和短读长异构体测序进行准确的融合转录本识别。
 img: assets/img/projects/ctat_lr_fusion.jpg
 importance: 1
 category: software

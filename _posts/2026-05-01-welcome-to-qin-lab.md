@@ -1,9 +1,11 @@
 ---
 layout: post
 title: Welcome to the Qin AIM Lab
+title_zh: Qin AIM Lab 网站上线
 date: 2026-05-01
 categories: lab-news
 description: Introducing the Qin AIM Lab's research directions in AI, spatial multi-omics, and long-read genomics.
+description_zh: 介绍 Qin AIM Lab 在 AI、空间多组学和长读长基因组学方向的研究布局。
 related_posts: false
 ---
 

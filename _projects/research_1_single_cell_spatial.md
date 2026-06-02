@@ -1,7 +1,10 @@
 ---
 layout: page
 title: Single cell and Spatial Multi-Omics
+title_zh: 单细胞与空间多组学
+url_zh: /ch/projects/research_1_single_cell_spatial/
 description: AI-driven methods for single-cell and spatial transcriptomics, with a focus on Xenium and tissue architecture.
+description_zh: 面向单细胞和空间转录组学的 AI 驱动方法，重点关注 Xenium 数据分析和组织结构建模。
 img: assets/img/projects/single_cell_spatial.jpg
 importance: 1
 category: research

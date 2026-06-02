@@ -8,14 +8,24 @@ middle_name:
 last_name: Qin
 contact_note: >
   Qin AIM Lab welcomes motivated students, postdocs, engineers, and clinicians interested in computational biology, biomedical AI, and translational genomics.
+contact_note_zh: >
+  Qin AIM Lab 欢迎对计算生物学、生物医学 AI、空间与单细胞多组学、长读长测序和转化基因组学感兴趣的学生、博士后、工程师和临床合作者加入或交流。
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Qin AIM Lab, the AI and Multi-Omics Research for Precision Medicine Lab at Wuhan University, develops computational methods for regulatory genomics, clinical genomics, cancer genomics, and precision medicine.
+description_zh: >
+  Qin AIM Lab 是武汉大学面向精准医学的 AI 与多组学研究实验室，致力于发展面向调控基因组学、临床基因组学、癌症基因组学和精准医学的计算方法。
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
+footer_text_zh: >
+  本网站基于 <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> 和 <a href="https://github.com/alshedivat/al-folio">al-folio</a> 主题构建，
+  托管于 <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>。
+  图片来自 <a href="https://unsplash.com" target="_blank">Unsplash</a>。
 keywords: computational biology, bioinformatics, biomedical AI, multi-omics, genomics, precision medicine, Qin AIM Lab # add your own keywords or leave empty
-lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
+lang: en # the default language of your site (for example: en, fr, cn, ru, etc.)
+default_lang: en
+languages: [en, zh]
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://qinqian.github.io # the base hostname & protocol for your site
@@ -93,7 +103,9 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 
 blog_name: Qin AIM Lab Blog # blog_name will be displayed in your blog page
 blog_description: Research notes, lab updates, and methods from the Qin AIM Lab
-permalink: /blog/:year/:title/
+blog_name_zh: Qin AIM Lab 博客
+blog_description_zh: Qin AIM Lab 的科研笔记、课题组动态与方法介绍
+permalink: /en/blog/:year/:title/
 lsi: false # produce an index for related posts
 
 # Pagination
@@ -193,6 +205,8 @@ exclude:
   - QUICKSTART.md
   - _pages/about_einstein.md
   - _pages/about_pi.md
+  - _pages/en/about_pi.md
+  - _pages/ch/about_pi.md
   - _pages/books.md
   - _pages/dropdown.md
   - _pages/teaching.md
@@ -291,9 +305,9 @@ jekyll-archives:
   posts:
     enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
     permalinks:
-      year: "/blog/:year/"
-      tags: "/blog/:type/:name/"
-      categories: "/blog/:type/:name/"
+      year: "/en/blog/:year/"
+      tags: "/en/blog/:type/:name/"
+      categories: "/en/blog/:type/:name/"
   books:
     enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 

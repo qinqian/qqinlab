@@ -1,7 +1,10 @@
 ---
 layout: page
 title: Cistrome Data Browser
+title_zh: Cistrome Data Browser
+url_zh: /ch/projects/software_6_cistrome_db/
 description: A data portal for ChIP-seq and chromatin accessibility data in human and mouse, with integrative gene regulation tools.
+description_zh: 面向人类和小鼠 ChIP-seq 与染色质可及性数据的数据门户，并提供整合式基因调控分析工具。
 img: assets/img/projects/cistrome_db.jpg
 importance: 6
 category: software

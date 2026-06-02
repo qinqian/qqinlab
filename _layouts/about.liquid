@@ -1,6 +1,20 @@
 ---
 layout: default
 ---
+{% assign current_lang = page.lang | default: site.default_lang | default: site.lang %}
+{% if current_lang == 'zh' %}
+  {% assign news_url = '/ch/news/' %}
+  {% assign publications_url = '/ch/publications/' %}
+  {% assign news_label = '新闻' %}
+  {% assign selected_publications_label = '代表性论文' %}
+  {% assign contact_note = site.contact_note_zh %}
+{% else %}
+  {% assign news_url = '/en/news/' %}
+  {% assign publications_url = '/en/publications/' %}
+  {% assign news_label = 'news' %}
+  {% assign selected_publications_label = 'selected publications' %}
+  {% assign contact_note = site.contact_note %}
+{% endif %}
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">
@@ -45,7 +59,7 @@ layout: default
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+        <a href="{{ news_url | relative_url }}" style="color: inherit">{{ news_label }}</a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}
@@ -61,7 +75,7 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        <a href="{{ publications_url | relative_url }}" style="color: inherit">{{ selected_publications_label }}</a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
@@ -71,7 +85,7 @@ layout: default
       <div class="social">
         <div class="contact-icons">{% social_links %}</div>
 
-        <div class="contact-note">{{ site.contact_note }}</div>
+        <div class="contact-note">{{ contact_note }}</div>
       </div>
     {% endif %}
 

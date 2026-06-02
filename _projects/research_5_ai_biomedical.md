@@ -1,7 +1,10 @@
 ---
 layout: page
 title: AI for Biomedical Data
+title_zh: 面向生物医学数据的 AI
+url_zh: /ch/projects/research_5_ai_biomedical/
 description: Deep learning, probabilistic models, and generative methods for multi-omics, regulatory genomics, and clinical genomics.
+description_zh: 面向多组学、调控基因组学和临床基因组学的深度学习、概率模型与生成式方法。
 img: assets/img/projects/ai_biomedical.jpg
 importance: 5
 category: research

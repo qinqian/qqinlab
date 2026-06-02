@@ -1,7 +1,10 @@
 ---
 layout: page
 title: Cancer Genomics and Evolution
+title_zh: 癌症基因组学与演化
+url_zh: /ch/projects/research_3_cancer_genomics/
 description: Fusion transcripts, tumor structural variation, somatic mosaicism, and developmental origins of cancer cell states.
+description_zh: 研究融合转录本、肿瘤结构变异、体细胞嵌合以及癌细胞状态的发育起源。
 img: assets/img/projects/cancer_genomics.jpg
 importance: 3
 category: research

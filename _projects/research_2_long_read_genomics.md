@@ -1,7 +1,10 @@
 ---
 layout: page
 title: Long-Read Sequencing Methodology
+title_zh: 长读长测序方法学
+url_zh: /ch/projects/research_2_long_read_genomics/
 description: Algorithms for transcript isoforms, structural variation, and regulatory disruption from PacBio and ONT long reads.
+description_zh: 面向 PacBio 和 ONT 长读长数据的算法，用于解析转录本异构体、结构变异和调控扰动。
 img: assets/img/projects/long_read_genomics.jpg
 importance: 2
 category: research

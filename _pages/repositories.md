@@ -2,12 +2,12 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Live GitHub stats for the PI's profile and the lab's open-source software.
+description: GitHub repositories for the Qin AIM Lab and related open-source software.
 nav: false
 nav_order: 7
 ---
 
-Live GitHub activity for the **Qin AIM Lab**. The first card shows the PI's overall profile. The cards below are the repositories behind the tools featured on the [projects]({{ '/projects/' | relative_url }}) page. For narrative descriptions and related publications, see the projects page; for raw activity (stars, commits, PRs, languages), browse here.
+Browse the [Qin AIM Lab GitHub organization](https://github.com/orgs/qqinlab/repositories) for lab software and analysis workflows. The first card below shows the PI's GitHub profile. The repository cards include lab projects and related tools featured on the [projects]({{ '/en/projects/' | relative_url }}) page.
 
 {% if site.data.repositories.github_users %}
 

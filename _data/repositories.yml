@@ -4,6 +4,9 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
+  - qqinlab/SpatialESS # spatial cell-cell communication analysis
+  - qqinlab/CellChatESS # lab fork of spatial communication software
+  - qqinlab/longread-rnaseq-pipeline # long-read RNA-seq workflow
   - qinqian/qqinlab # this website (al-folio source)
   - qinqian/minisv.py # Long-Read Somatic SV (pangenome + de novo personal assembly)
   - TrinityCTAT/CTAT-LR-fusion # long-read fusion transcript caller

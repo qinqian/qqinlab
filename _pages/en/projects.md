@@ -11,7 +11,7 @@ display_categories: [research, software]
 horizontal: false
 ---
 
-The **Qin AIM Lab** builds computational methods at the interface of AI and multi-omics, with a focus on spatial transcriptomics, long-read sequencing, cancer and clinical genomics, and regulatory genomics. Below are the lab's main **research directions** and the **open-source software** we develop and maintain. Each card links to a short overview and the related publications.
+The **Qin AIM Lab** builds computational methods at the interface of AI and multi-omics, with a focus on spatial transcriptomics, RNA velocity and cell fate prediction, long-read sequencing, cancer and clinical genomics, and regulatory genomics. Below are the lab's main **research directions** and the **open-source software** we develop and maintain. Each card links to a short overview and the related publications.
 
 <!-- pages/projects.md -->
 <div class="projects">

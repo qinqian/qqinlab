@@ -35,8 +35,12 @@ The lab combines expertise in epigenomics, clinical genomics, cancer genomics, l
 
 We also emphasize **Xenium spatial transcriptomics methodology development**, including scalable cell segmentation, tissue architecture analysis, cell-state mapping, and cell-cell interaction workflows for immune-mediated disease research. Across these areas, our goal is to build robust algorithms, reproducible pipelines, and widely usable data resources that connect large-scale omics data with biological discovery and precision medicine.
 
+**RNA velocity and cell fate prediction** are another main research direction. We develop probabilistic methods to infer how cell states change over time, quantify uncertainty in those predictions, and study developmental trajectories and cell fate decisions from single-cell data.
+
 ## Join the lab
 
 We welcome motivated students, postdocs, engineers, and clinicians interested in computational biology, biomedical AI, spatial and single-cell multi-omics, long-read sequencing, and translational genomics. For inquiries, contact Qian Qin at qinqian [at] whu [dot] edu [dot] cn.
 
 See the [people]({{ '/en/people/' | relative_url }}) page for current members and [publications]({{ '/en/publications/' | relative_url }}) for recent work.
+
+Explore our [GitHub organization](https://github.com/orgs/qqinlab/repositories) for lab software and analysis workflows.

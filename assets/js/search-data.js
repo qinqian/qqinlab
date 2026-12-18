@@ -132,6 +132,11 @@ ninja.data = [{
           description: "Deep learning, probabilistic models, and generative methods for multi-omics, regulatory genomics, and clinical genomics.",
           section: "Projects",handler: () => {
               window.location.href = "/qqinlab/projects/research_5_ai_biomedical/";
+            },},{id: "projects-rna-velocity-and-cell-fate-prediction",
+          title: 'RNA Velocity and Cell Fate Prediction',
+          description: "Probabilistic methods for RNA velocity, developmental trajectories, and cell fate prediction from single-cell data.",
+          section: "Projects",handler: () => {
+              window.location.href = "/qqinlab/projects/research_6_rna_velocity_cell_fate/";
             },},{id: "projects-ctat-lr-fusion",
           title: 'CTAT-LR-Fusion',
           description: "Accurate fusion transcript identification from long- and short-read isoform sequencing at bulk or single-cell resolution.",

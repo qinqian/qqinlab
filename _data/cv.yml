@@ -4,7 +4,7 @@ cv:
   email: qinqian@whu.edu.cn
   location: Wuhan, China
   image: /assets/img/profile/qian-qin.jpg
-  summary: Computational biologist developing AI and multi-omics methods with a professional focus on spatial transcriptomics analysis and long-read RNA-seq/DNA-seq structural variant analysis. Current work includes cancer genomics, scalable cell segmentation pipelines, immune-mediated disease research, and long-read sequencing approaches for resolving complex transcriptomic and genomic variation.
+  summary: AI researcher developing computational and multi-omics methods with a professional focus on spatial transcriptomics analysis and long-read RNA-seq/DNA-seq structural variant analysis. Current work includes cancer genomics, scalable cell segmentation pipelines, immune-mediated disease research, and long-read sequencing approaches for resolving complex transcriptomic and genomic variation.
 
   social_networks:
     - network: GitHub

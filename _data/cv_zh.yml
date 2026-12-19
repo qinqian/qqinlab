@@ -4,7 +4,7 @@ cv:
   email: qinqian@whu.edu.cn
   location: 武汉，中国
   image: /assets/img/profile/qian-qin.jpg
-  summary: 秦谦是一名计算生物学研究者，致力于发展 AI 与多组学方法，重点关注空间转录组学分析和 long-read RNA-seq/DNA-seq 结构变异分析。当前研究包括癌症基因组学、可扩展细胞分割流程、免疫相关疾病研究，以及用于解析复杂转录组和基因组变异的长读长测序方法。
+  summary: 秦谦是一名人工智能研究者，致力于发展 AI 与多组学方法，重点关注空间转录组学分析和 long-read RNA-seq/DNA-seq 结构变异分析。当前研究包括癌症基因组学、可扩展细胞分割流程、免疫相关疾病研究，以及用于解析复杂转录组和基因组变异的长读长测序方法。
 
   social_networks:
     - network: GitHub

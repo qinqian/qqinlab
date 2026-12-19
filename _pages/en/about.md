@@ -35,7 +35,10 @@ The lab combines expertise in epigenomics, clinical genomics, cancer genomics, l
 
 We also emphasize **Xenium spatial transcriptomics methodology development**, including scalable cell segmentation, tissue architecture analysis, cell-state mapping, and cell-cell interaction workflows for immune-mediated disease research. Across these areas, our goal is to build robust algorithms, reproducible pipelines, and widely usable data resources that connect large-scale omics data with biological discovery and precision medicine.
 
-**RNA velocity and cell fate prediction** are another main research direction. We develop probabilistic methods to infer how cell states change over time, quantify uncertainty in those predictions, and study developmental trajectories and cell fate decisions from single-cell data.
+## Software
+
+- [EchoSV](https://github.com/parklab/EchoSV) compares and merges structural variant calls across reference genomes and haplotypes.
+- [MiniSV](https://github.com/qinqian/minisv.py) calls somatic structural variants from long-read sequencing data using pangenome and personal genome assemblies.
 
 ## Join the lab
 

@@ -74,3 +74,6 @@ horizontal: false
   {% endif %}
 {% endif %}
 </div>
+<div class="publications">
+  {% bibliography --group_by none --query @*[selected=true]* --sort_by sort_date --order descending %}
+</div>

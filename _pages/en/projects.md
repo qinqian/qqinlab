@@ -67,3 +67,6 @@ The **Qin AIM Lab** builds computational methods at the interface of AI and mult
   {% endif %}
 {% endif %}
 </div>
+<div class="publications">
+  {% bibliography --group_by none --query @*[selected=true]* --sort_by sort_date --order descending %}
+</div>

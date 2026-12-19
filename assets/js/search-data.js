@@ -53,17 +53,31 @@ ninja.data = [{
           },
         },{id: "nav-研究项目",
           title: "研究项目",
-          description: "Qin AIM Lab 的研究方向与开源软件。",
+          description: "Qin AIM Lab 的研究方向。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/qqinlab/ch/projects/";
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "Research themes and software developed by the Qin AIM Lab.",
+          description: "Research directions of the Qin AIM Lab.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/qqinlab/en/projects/";
+          },
+        },{id: "nav-开源软件",
+          title: "开源软件",
+          description: "Qin AIM Lab 及合作者开发的软件和分析流程。",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/qqinlab/ch/software/";
+          },
+        },{id: "nav-software",
+          title: "software",
+          description: "Software and analysis workflows from the Qin AIM Lab and collaborators.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/qqinlab/en/software/";
           },
         },{id: "nav-简历",
           title: "简历",

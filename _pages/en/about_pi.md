@@ -1,4 +1,4 @@
-**Qian Qin (秦谦)** is a professor at the School of AI, Wuhan University, and the principal investigator of the Qin AIM Lab. His research focuses on computational biology, biomedical AI, regulatory genomics, cancer genomics, single-cell and spatial multi-omics, long-read sequencing, structural variation, and precision medicine.
+Qian Qin is a professor at the School of AI, Wuhan University, and the principal investigator of the Qin AIM Lab. His research focuses on computational biology, biomedical AI, regulatory genomics, cancer genomics, single-cell and spatial multi-omics, long-read sequencing, structural variation, and precision medicine.
 
 Dr. Qin received his PhD from Tongji University in 2017, where he worked with Dr. Xiaole Shirley Liu and contributed to the ENCODE project. During his doctoral training, he developed computational methods for epigenomic data analysis, led the construction of the Cistrome Data Browser, and built machine-learning algorithms for integrating large-scale epigenomic datasets and modeling regulatory patterns.
 
@@ -6,13 +6,4 @@ He later worked at the Children's Hospital of Fudan University, where he studied
 
 Dr. Qin has led the development of multiple bioinformatics tools that have been widely used at international research institutions including the Broad Institute. He has published more than 30 peer-reviewed papers, with representative work cited more than 5,700 times, and his software tools have served more than 500,000 research users.
 
-## Training
-
-Dr. Qin is deeply honored and grateful to have trained under the following exceptional mentors at successive stages of his career:
-
-- PhD with Dr. [Xiaole Shirley Liu](https://liulab-dfci.github.io/), Tongji University & Dana-Farber Cancer Institute
-- Clinical genomics with Dr. [Wenhao Zhou](https://www.gzhmu.edu.cn/info/1126/42931.htm), Children's Hospital of Fudan University & Guangzhou Medical University
-- Postdoc jointly with Dr. [David Langenau](https://www.massgeneral.org/pathology/research/langenau-lab) and Dr. [Luca Pinello](https://www.massgeneral.org/cancer-center/clinical-trials-and-research/center-for-cancer-research/investigators/pinello-lab), Massachusetts General Hospital & Harvard Medical School
-- Scientist with Dr. [Heng Li](https://hlilab.github.io/), Dana-Farber Cancer Institute & Harvard Medical School
-- Scientist jointly with Dr. [Kevin Wei](https://kevinweilab.com/) and Dr. [Ilya Korsunsky](https://www.korsunskylab.org/), Brigham and Women's Hospital & Harvard Medical School
-- Additional mentorship from Dr. [Brian Haas](https://personal.broadinstitute.org/bhaas/), Broad Institute of MIT and Harvard
+Dr. Qin is grateful for the mentorship he received throughout his training: from [Xiaole Shirley Liu](https://liulab-dfci.github.io/) during his PhD; [Wenhao Zhou](https://www.gzhmu.edu.cn/info/1126/42931.htm) in clinical genomics; [David Langenau](https://www.massgeneral.org/pathology/research/langenau-lab) and [Luca Pinello](https://www.massgeneral.org/cancer-center/clinical-trials-and-research/center-for-cancer-research/investigators/pinello-lab) during his postdoctoral work; and [Heng Li](https://hlilab.github.io/), [Kevin Wei](https://kevinweilab.com/), and [Ilya Korsunsky](https://www.korsunskylab.org/) during his scientist appointments. He also thanks [Brian Haas](https://personal.broadinstitute.org/bhaas/) for his valuable guidance.

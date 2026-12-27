@@ -1,36 +1,103 @@
 ---
 layout: page
 ---
-<div class="post">
-  <article>
-    {% if page.profiles %}
-      {% for profile in page.profiles %}
-        <hr>
-        <div class="profile float-{% if profile.align == 'left' %}left{% else %}right{% endif %}">
-          {% if profile.image %}
-            {% assign profile_image_path = profile.image | prepend: 'assets/img/' %}
-            {% if profile.image_circular %}
-              {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-            {% else %}
-              {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
-            {% endif %}
-            {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px) 30vw, 95vw"{% endcapture %}
-            {% include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile.image %}
-          {% endif %}
-          {% if profile.more_info %}
-            <div class="more-info">{{ profile.more_info }}</div>
-          {% endif %}
-        </div>
+{% assign current_lang = page.lang | default: site.default_lang | default: site.lang %}
 
-        <div class="clearfix">
-          {% if profile.content %}
-            {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
-            {{ profile_content | markdownify }}
-          {% else %}
-            {{ content }}
-          {% endif %}
-        </div>
-      {% endfor %}
+<div class="team-page">
+  {% for profile in page.profiles %}
+    {% if current_lang == 'zh' %}
+      {% assign profile_name = profile.name_zh %}
+    {% else %}
+      {% assign profile_name = profile.name_en %}
     {% endif %}
-  </article>
+    <section class="team-member team-member--pi">
+      <div class="team-member__photo">
+        {% assign profile_image_path = profile.image | prepend: '/assets/img/' %}
+        <img
+          src="{{ profile_image_path | relative_url }}"
+          alt="{{ profile_name | escape }}"
+          width="160"
+          height="200"
+          loading="eager"
+          decoding="async"
+        >
+      </div>
+      <div class="team-member__body">
+        <h2>{{ profile_name }}</h2>
+        {% if profile.more_info %}
+          <div class="team-member__role">{{ profile.more_info }}</div>
+        {% endif %}
+        {% if profile.content %}
+          {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
+          {{ profile_content | markdownify }}
+        {% endif %}
+      </div>
+    </section>
+  {% endfor %}
+
+  {% if page.team %}
+    {% assign groups = 'staff,graduate,undergraduate' | split: ',' %}
+    {% for group in groups %}
+      {% if current_lang == 'zh' %}
+        {% case group %}
+          {% when 'staff' -%}
+            {%- assign group_title = '科研人员与助理' %}
+          {% when 'graduate' -%}
+            {%- assign group_title = '研究生' %}
+          {% when 'undergraduate' -%}
+            {%- assign group_title = '本科生与实习生' %}
+        {% endcase %}
+      {% else %}
+        {% case group %}
+          {% when 'staff' -%}
+            {%- assign group_title = 'Research staff and assistants' %}
+          {% when 'graduate' -%}
+            {%- assign group_title = 'Graduate students' %}
+          {% when 'undergraduate' -%}
+            {%- assign group_title = 'Undergraduate students and interns' %}
+        {% endcase %}
+      {% endif %}
+      <h2 class="team-page__group-title">{{ group_title }}</h2>
+      {% assign members = site.data.people | where: 'group', group %}
+      {% for member in members %}
+        {% if current_lang == 'zh' %}
+          {% assign member_name = member.name_zh %}
+          {% assign member_role = member.role_zh %}
+          {% assign member_intro = member.intro_zh %}
+          {% assign member_hobbies = member.hobbies_zh %}
+          {% assign hobbies_label = '兴趣爱好' %}
+        {% else %}
+          {% assign member_name = member.name_en %}
+          {% assign member_role = member.role_en %}
+          {% assign member_intro = member.intro_en %}
+          {% assign member_hobbies = member.hobbies_en %}
+          {% assign hobbies_label = 'Interests' %}
+        {% endif %}
+        <section class="team-member" id="{{ member.name_en | slugify }}">
+          <div class="team-member__photo">
+            {% assign member_image_path = member.image | prepend: '/assets/img/' %}
+            <img
+              src="{{ member_image_path | relative_url }}"
+              alt="{{ member_name | escape }}"
+              width="120"
+              height="150"
+              loading="lazy"
+              decoding="async"
+              {% if member.photo_position %}
+                style="object-position: {{ member.photo_position }}"
+              {% endif %}
+            >
+          </div>
+          <div class="team-member__body">
+            <h3>{{ member_name }}</h3>
+            <p class="team-member__role">{{ member_role }}</p>
+            <p>{{ member_intro }}</p>
+            <p class="team-member__hobbies">
+              <strong>{{ hobbies_label }}:</strong> {{ member_hobbies }}
+            </p>
+          </div>
+        </section>
+      {% endfor %}
+    {% endfor %}
+  {% endif %}
 </div>

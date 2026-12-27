@@ -8,8 +8,12 @@ description: Members of the Qin AIM Lab.
 nav: true
 nav_order: 2
 
+team: true
+
 profiles:
-  - align: right
+  - name_en: Qian Qin
+    name_zh: 秦谦
+    align: right
     image: profile/qian-qin.jpg
     content: about_pi.md
     image_circular: true

@@ -55,6 +55,84 @@ ul.task-list input[type="checkbox"] {
 
 // Profile
 
+.team-page__group-title {
+  margin-top: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.team-member {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 1.25rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--global-divider-color);
+
+  h2,
+  h3 {
+    margin-top: 0;
+    margin-bottom: 0.35rem;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.team-member__photo img {
+  display: block;
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.45rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.team-member__role {
+  margin-bottom: 0.65rem;
+  color: var(--global-text-color-light);
+
+  p {
+    margin-bottom: 0;
+  }
+}
+
+.team-member__hobbies {
+  color: var(--global-text-color-light);
+  font-size: 0.9rem;
+}
+
+.team-member--pi {
+  grid-template-columns: 160px minmax(0, 1fr);
+
+  .team-member__photo img {
+    width: 160px;
+    height: 200px;
+  }
+}
+
+@media (max-width: 575px) {
+  .team-member {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 0.9rem;
+
+    .team-member__photo img {
+      width: 88px;
+      height: 110px;
+    }
+  }
+
+  .team-member--pi {
+    grid-template-columns: 1fr;
+
+    .team-member__photo img {
+      width: 160px;
+      height: 200px;
+    }
+  }
+}
+
 .profile {
   width: 100%;
 
